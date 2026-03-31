@@ -1,5 +1,5 @@
 export const SITE = {
-  website: "https://blog.namsang.co/",
+  website: "https://sangkyoonnam.github.io/namsang-blog/",
   author: "Sangkyoon Nam",
   profile: "https://www.linkedin.com/in/sangkyoonnam/",
   desc: "Staff Engineer · AI Product Builder | 시스템과 사람을 연결하는 기술 블로그",
